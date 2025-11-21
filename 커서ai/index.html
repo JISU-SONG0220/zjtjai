@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>짧콘랩브이 - 바이럴 마케팅 전략 설계</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 헤더 -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">짧콘랩브이</div>
+                <nav class="nav">
+                    <a href="#about" class="nav-link">짧콘랩</a>
+                    <a href="#services" class="nav-link">짧콘랩</a>
+                    <button class="btn-contact" onclick="openContactModal()">문의하기</button>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- 메인 히어로 섹션 -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    우리 브랜드의,<br>
+                    전략이 필요하다면?
+                </h1>
+                <p class="hero-subtitle">
+                    브랜드 진단부터 전략 제안까지, 짧콘랩브이와 함께<br>
+                    매출 달성의 첫 단계를 시작해 보세요
+                </p>
+                <button class="btn-primary" onclick="openContactModal()">프로젝트 의뢰</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 주목 받으실 준비가 되었을까요? -->
+    <section class="attention-section">
+        <div class="container">
+            <h2 class="section-title">
+                <strong>주목 받으실 준비가</strong><br>
+                <strong>되었을까요?</strong>
+            </h2>
+            <div class="mockup-container">
+                <div class="desktop-mockup">
+                    <div class="mockup-label">데스크탑 목업</div>
+                    <div class="mockup-panel"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 우리는 섹션 -->
+    <section class="we-are-section">
+        <div class="container">
+            <div class="we-are-content">
+                <h2 class="we-are-title">
+                    우리는<br><br>
+                    단순 '노출'이 아닌<br><br>
+                    '이슈'를 만드는 바이럴을<br><br>
+                    만듭니다.
+                </h2>
+                <p class="we-are-description">
+                    작은 흐름부터 큰 움직임으로<br>
+                    이어지도록<br>
+                    자연스러운 브랜드를 설계합니다.
+                </p>
+                <button class="btn-primary" onclick="openContactModal()">문의하기</button>
+            </div>
+            <div class="icons-grid">
+                <div class="icon-item">
+                    <div class="icon">⚡</div>
+                </div>
+                <div class="icon-item">
+                    <div class="icon">💬</div>
+                </div>
+                <div class="icon-item">
+                    <div class="icon">📱</div>
+                </div>
+                <div class="icon-item">
+                    <div class="icon">📺</div>
+                </div>
+                <div class="icon-item">
+                    <div class="icon">👥</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 실행만 하는 곳은 많습니다 섹션 -->
+    <section class="difference-section">
+        <div class="container">
+            <p class="difference-text">
+                실행만 하는 곳은 많습니다.<br>
+                그러나,<br>
+                설계하는 바이럴 마케팅사는<br>
+                적습니다.
+            </p>
+            <div class="brand-values">
+                <p class="brand-value">짧콘랩브이는 '바이럴'을 넘어</p>
+                <div class="value-highlights">
+                    <span class="highlight">머릿속에 오래 기억되게</span>
+                    <span class="highlight">자꾸 소문나게</span>
+                    <span class="highlight">그리고 잘 보이게</span>
+                </div>
+                <p class="brand-value">브랜드를 만듭니다.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 이런 고민, 해 본 적 있으시죠? -->
+    <section class="concerns-section">
+        <div class="container">
+            <h2 class="section-title">
+                <strong>이런 고민,</strong><br>
+                <strong>해 본 적 있으시죠?</strong>
+            </h2>
+            <div class="concerns-grid">
+                <div class="concern-item">브랜드에 적합한 바이럴 마케팅이 뭔지 모르겠어요</div>
+                <div class="concern-item">믿고 맡겼는데 전문성이 없을까봐 걱정돼요</div>
+                <div class="concern-item">단발성 콘텐츠로 끝났어요</div>
+                <div class="concern-item">성과가 있는지 잘 모르겠어요</div>
+                <div class="concern-item">처음엔 소통이 잘 됐는데, 중간부터 연락이 잘 안 됐어요</div>
+                <div class="concern-item">콘텐츠가 우리 브랜드랑 너무 안 맞았어요</div>
+                <div class="concern-item">요청 사항을 그대로 실행만 해줬어요</div>
+                <div class="concern-item">인플루언서만 쓰고, 정작 우리 브랜드 이야기는 없었어요</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 브랜드가 바라는 건 섹션 -->
+    <section class="brand-wants-section">
+        <div class="container">
+            <h2 class="section-title">
+                브랜드가 바라는 건<br>
+                단순 노출이 아닌<br>
+                대세를 만드는 이슈입니다.
+            </h2>
+        </div>
+    </section>
+
+    <!-- 왜? 짧콘랩브이는 다를까요? -->
+    <section class="why-different-section">
+        <div class="container">
+            <h2 class="section-title">왜? 짧콘랩브이는 다를까요?</h2>
+            
+            <!-- 전략설계 -->
+            <div class="feature-card">
+                <div class="feature-header">
+                    <h3 class="feature-title">전략설계</h3>
+                    <p class="feature-quote">
+                        "바이럴은 실행이 아니라,<br>
+                        구조 설계입니다."
+                    </p>
+                </div>
+                <p class="feature-description">
+                    짧콘랩브이는 단순하게 콘텐츠를 생성하는것이 아닌, 브랜드 목적, 소비자 행동 패턴, 채널 확산 구조까지 이슈가 되기 위한 전략을 설계합니다.
+                </p>
+                <ul class="feature-list">
+                    <li>브랜드 진단 후 현재 바이럴 단계 분석</li>
+                    <li>채널별 전략 수립</li>
+                    <li>콘텐츠 포맷 기획</li>
+                    <li>검색·공유·전환이 연결되는 퍼널 설계</li>
+                </ul>
+            </div>
+
+            <!-- 전문성 -->
+            <div class="feature-card">
+                <div class="feature-header">
+                    <h3 class="feature-title">전문성</h3>
+                    <p class="feature-quote">
+                        "이슈를 만들어 본 팀이,<br>
+                        이슈를 설계합니다."
+                    </p>
+                </div>
+                <p class="feature-description">
+                    짧콘랩브이는 후기가 아닌 전략을 설계하고,<br>
+                    단순 노출이 아닌 여론을 설계합니다.
+                </p>
+                <ul class="feature-list">
+                    <li>채널별 알고리즘, 사용자 흐름에 대한 높은 이해</li>
+                    <li>바이럴 관점에서 보는 콘텐츠의 설계 방식</li>
+                    <li>블로그·인스타·커뮤니티 등 각 채널별 바이럴 구조 최적화</li>
+                    <li>바이럴 이후 전환까지 고려한 스토리텔링 설계</li>
+                </ul>
+            </div>
+
+            <!-- 측정 및 개선 -->
+            <div class="feature-card">
+                <div class="feature-header">
+                    <h3 class="feature-title">측정 및 개선</h3>
+                    <p class="feature-quote">
+                        "퍼졌는지, 어떻게 퍼졌는지를<br>
+                        분석합니다."
+                    </p>
+                </div>
+                <p class="feature-description">
+                    짧콘랩브이는 단순 노출 수치가 아닌,<br>
+                    콘텐츠별 확산 흐름을 정량·정성 분석합니다.
+                </p>
+                <ul class="feature-list">
+                    <li>채널별 인터렉션 측정</li>
+                    <li>키워드별 검색량 변화 추적</li>
+                    <li>브랜드 및 콘텐츠 반응 정성 분석</li>
+                    <li>월간 리포트 및 개선 전략 보고</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- 서비스 섹션 -->
+    <section class="services-section">
+        <div class="container">
+            <h2 class="section-title">
+                브랜드의 목적에 맞춰<br>
+                '이슈'가<br>
+                '의도적으로' 발생하도록<br>
+                전략을 설계합니다.
+            </h2>
+            <div class="services-grid">
+                <div class="service-item">
+                    <h3 class="service-title">캠페인 기획</h3>
+                    <ul class="service-list">
+                        <li>이슈 구조 설계</li>
+                        <li>키워드 기획</li>
+                        <li>바이럴 믹스 구성</li>
+                    </ul>
+                </div>
+                <div class="service-item">
+                    <h3 class="service-title">인플루언서 바이럴</h3>
+                    <ul class="service-list">
+                        <li>인스타그램 체험단</li>
+                        <li>유튜브 PPL</li>
+                        <li>틱톡/릴스 숏폼 협찬</li>
+                    </ul>
+                </div>
+                <div class="service-item">
+                    <h3 class="service-title">블로그/포털 바이럴</h3>
+                    <ul class="service-list">
+                        <li>블로그 기자단</li>
+                        <li>지식인 콘텐츠</li>
+                    </ul>
+                </div>
+                <div class="service-item">
+                    <h3 class="service-title">SEO</h3>
+                    <ul class="service-list">
+                        <li>웹문서 최적화</li>
+                        <li>블로그 최적화</li>
+                        <li>키워드 최적화</li>
+                    </ul>
+                </div>
+                <div class="service-item">
+                    <h3 class="service-title">SNS 바이럴</h3>
+                    <ul class="service-list">
+                        <li>숏폼 제작</li>
+                        <li>해시태그 캠페인</li>
+                        <li>챌린지</li>
+                        <li>이벤트 콘텐츠</li>
+                    </ul>
+                </div>
+                <div class="service-item">
+                    <h3 class="service-title">카페/커뮤니티 바이럴</h3>
+                    <ul class="service-list">
+                        <li>카페, 커뮤니티 콘텐츠</li>
+                        <li>파워페이지 콘텐츠</li>
+                        <li>구매 후기</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 문의하기 모달 -->
+    <div id="contactModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeContactModal()">&times;</span>
+            <h2 class="modal-title">프로젝트 의뢰</h2>
+            <form id="contactForm" class="contact-form">
+                <div class="form-group">
+                    <label for="company">기업명 <span class="required">*</span></label>
+                    <input type="text" id="company" name="company" required>
+                </div>
+                <div class="form-group">
+                    <label for="name">이름 <span class="required">*</span></label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">연락처 <span class="required">*</span></label>
+                    <input type="tel" id="phone" name="phone" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">이메일 <span class="required">*</span></label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">문의 내용 <span class="required">*</span></label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <div class="form-group checkbox-group">
+                    <label>
+                        <input type="checkbox" required>
+                        개인정보처리방침에 동의합니다 (필수)
+                    </label>
+                </div>
+                <button type="submit" class="btn-primary">문의하기</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- 문의 완료 모달 -->
+    <div id="successModal" class="modal">
+        <div class="modal-content success-modal">
+            <span class="close" onclick="closeSuccessModal()">&times;</span>
+            <h2 class="modal-title">문의 완료</h2>
+            <p class="success-message">
+                짧콘랩과 성공적인 콘텐츠 제작을<br>
+                시작해보세요!
+            </p>
+            <button class="btn-primary" onclick="closeSuccessModal()">닫기</button>
+        </div>
+    </div>
+
+    <!-- 푸터 -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 짧콘랩브이. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
